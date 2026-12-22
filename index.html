@@ -1,238 +1,187 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Joshua Dopkowski — Advisor in Commercial Systems, Teaching, Strategy &amp; Build Studio</title>
-  <meta name="description" content="Joshua Dopkowski — RGM &amp; TPM deployment integrity, commercial finance, and PE due diligence. Former Finance Director at L'Oréal SalonCentric. Lyon, France. EMEA &amp; North America." />
-  <link rel="icon" href="/favicon/favicon.ico" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/portfolio-light.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doppler/Edward: things Josh builds</title>
+  <meta name="description" content="Josh Dopkowski's build hobbies: a rude weather donkey, a finance simulator, stock write-ups, a book and an ANSI art gallery.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+<a class="skip" href="#board">Skip to the projects</a>
 
-  <!-- ===== HEADER / NAV ===== -->
-  <header class="site-header">
-    <div class="nav">
-      <a class="brand" href="/">
-        <img class="brand-logo" src="/assets/img/header_logo_banner.png" alt="Doppler/Edward" />
-      </a>
-      <button class="hamburger" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="links">
-        <a href="/" aria-current="page">Home</a>
-        <a href="/commercial-systems.html">Deployment &amp; Rescue</a>
-        <a href="/education-training.html">Teaching &amp; Redline</a>
-        <a href="/strategy-governance.html">Due Diligence</a>
-        <div class="has-sub">
-          <a class="parent-link" href="/build-studio.html">Build Studio</a>
-          <button class="sub-toggle" data-sub-toggle aria-expanded="false" aria-label="Show Build Studio projects">
-            <span class="sub-caret"></span>
-          </button>
-          <div class="submenu">
-            <a href="/fpa-simulator.html">Redline</a>
-            <a href="/mister-donkey.html">Mister Donkey</a>
-            <a href="/global-ai.html">Global AI</a>
-            <a href="/advocacy.html">Advocacy &amp; Resilience</a>
-            <a href="/team.html">ANSI Art Gallery</a>
-          </div>
-        </div>
-        <a href="/blog.html">Blog</a>
-        <a class="btn cv-btn" href="/assets/docs/Joshua_Dopkowski_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-      </nav>
-    </div>
-  </header>
+<header class="wrap top">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="" width="44" height="44">Doppler/Edward</a>
+  <nav aria-label="Main">
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
 
-  <main>
+<main>
+  <div class="wrap intro">
+    <h1>I build odd things after work.</h1>
+    <p>I'm Josh. This is where I plug them all in: a weather donkey, a finance simulator, a book and a few that are harder to explain. Stomp on one.</p>
+  </div>
 
-    <!-- ===== 1. HERO ===== -->
-    <section class="page-hero">
-      <div class="wrap hero-grid">
-        <div>
-          <h1>Where margin<br>is decided.</h1>
-          <p class="hero-position">RGM &amp; TPM deployment integrity. Commercial finance. The gap between strategy and what the systems actually do.</p>
-          <p class="lead">Twenty years in CPG commercial finance and operations, then the platforms that now run those functions. I ran promotions, accruals, and full merchandise cycles before the software existed — which is why I can tell you which design decision will corrupt your settlement process before it does.</p>
-          <div class="hero-actions">
-            <a class="btn accent" href="#hired-for">See what I'm hired for</a>
-            <a class="btn" href="/assets/docs/Joshua_Dopkowski_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-            <a class="btn" href="mailto:joshua@doppleredward.com">Contact</a>
-          </div>
-        </div>
-        <aside class="hero-stack">
-          <div class="img-placeholder hero-img-placeholder">
-            <img src="/assets/img/joshua-hero.png" alt="Portrait-style visual of Joshua Dopkowski for the Doppler/Edward homepage" decoding="async" />
-          </div>
-        </aside>
-      </div>
-    </section>
+  <div class="board" id="board">
+    <ul class="wrap pedals">
+      <li><a class="pedal" href="#donkey" style="--c:var(--butter)">
+        <span class="knobs" aria-hidden="true"><span style="--a:-70deg;--b:-120deg">Sun</span><span style="--a:40deg;--b:140deg">Sass</span><span style="--a:10deg;--b:95deg">Rain</span></span>
+        <span class="name"><b>Mister Donkey</b><i>Weather, with insults</i></span>
+        <span class="foot"><span class="led live">Live</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal" href="#redline" style="--c:var(--fiesta);--t:var(--white)">
+        <span class="knobs" aria-hidden="true"><span style="--a:-20deg;--b:60deg">Price</span><span style="--a:50deg;--b:-110deg">Cash</span><span style="--a:-90deg;--b:140deg">Panic</span></span>
+        <span class="name"><b>Redline</b><i>Run a company into the wall, safely</i></span>
+        <span class="foot"><span class="led bench">Prototype</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal" href="#writing" style="--c:var(--mint)">
+        <span class="knobs" aria-hidden="true"><span style="--a:-100deg;--b:-130deg">Bull</span><span style="--a:60deg;--b:120deg">Bear</span><span style="--a:20deg;--b:140deg">Doubt</span></span>
+        <span class="name"><b>Stock takes</b><i>My Seeking Alpha articles</i></span>
+        <span class="foot"><span class="led live">Live</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal" href="#book" style="--c:var(--sonic);--t:var(--white)">
+        <span class="knobs" aria-hidden="true"><span style="--a:120deg;--b:140deg">List</span><span style="--a:30deg;--b:-20deg">Promo</span><span style="--a:-60deg;--b:-130deg">Net</span></span>
+        <span class="name"><b>Drinking the Waterfall</b><i>A book about pricing</i></span>
+        <span class="foot"><span class="led bench">Writing it</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal" href="#french" style="--c:var(--white)">
+        <span class="knobs" aria-hidden="true"><span style="--a:-40deg;--b:100deg">Tu</span><span style="--a:80deg;--b:-60deg">Vous</span><span style="--a:0deg;--b:140deg">Euh</span></span>
+        <span class="name"><b>Finally French</b><i>Practice for real-life French</i></span>
+        <span class="foot"><span class="led bench">Building</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal" href="#jolt" style="--c:#f28a2e">
+        <span class="knobs" aria-hidden="true"><span style="--a:-80deg;--b:-130deg">{ }</span><span style="--a:70deg;--b:130deg">Joke</span><span style="--a:-30deg;--b:50deg">Code</span></span>
+        <span class="name"><b>JOLT</b><i>JSON, but it got out of hand</i></span>
+        <span class="foot"><span class="led live">Parody</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal ansi" href="gallery.html" style="--c:#0000aa;--t:#ffff55">
+        <span class="knobs" aria-hidden="true"><span style="--a:-110deg;--b:-60deg">Baud</span><span style="--a:20deg;--b:120deg">Blink</span><span style="--a:60deg;--b:140deg">Bleep</span></span>
+        <span class="name"><b>ANSI gallery</b><i>Art from the dial-up years</i></span>
+        <span class="foot"><span class="led live">Live</span><span class="switch"></span></span></a></li>
+      <li><a class="pedal" href="about.html" style="--c:var(--plum);--t:var(--white)">
+        <span class="knobs" aria-hidden="true"><span style="--a:-20deg;--b:110deg">Day</span><span style="--a:40deg;--b:-70deg">Job</span><span style="--a:100deg;--b:30deg">Lyon</span></span>
+        <span class="name"><b>Josh</b><i>Who's stomping on all this</i></span>
+        <span class="foot"><span class="led live">Live</span><span class="switch"></span></span></a></li>
+    </ul>
+  </div>
 
-    <!-- ===== 2. EVIDENCE BAR ===== -->
-    <section class="evidence-bar" aria-label="Key proof points">
-      <div class="wrap">
-        <div class="stat-block reveal">
-          <span class="stat-num" data-count="20" data-display="20+">20+</span>
-          <span class="stat-unit">Years</span>
-          <span class="stat-desc">Commercial, finance, CPG, education, systems, and product-building experience.</span>
-        </div>
-        <div class="stat-block reveal reveal-delay-1">
-          <span class="stat-num" data-count="394" data-display="$394M">$394M</span>
-          <span class="stat-desc">Commercial finance responsibility within a global CPG / beauty company.</span>
-        </div>
-        <div class="stat-block reveal reveal-delay-2">
-          <span class="stat-num" data-count="600" data-display="600+">600+</span>
-          <span class="stat-unit">Hours</span>
-          <span class="stat-desc">Teaching, training, facilitation, and applied business education across finance, marketing, digital systems, and AI.</span>
-        </div>
-        <div class="stat-block reveal reveal-delay-3">
-          <span class="stat-num" data-count="24" data-display="24">24</span>
-          <span class="stat-desc">Markets — commercial execution and software deployment across North America, Europe, the Middle East, and Africa.</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 3. THREE THINGS I'M HIRED FOR ===== -->
-    <section class="pillars-section" id="hired-for" aria-label="Three engagements">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <span class="eyebrow">What I'm hired for</span>
-          <h2>Three engagements. One discipline.</h2>
-          <p>Each one is the same skill — catching where commercial logic and system behavior disagree — pointed at a different buyer.</p>
-        </div>
-        <div class="pillar-cards-grid three">
-
-          <!-- Card 01: Deployment Integrity & Rescue -->
-          <article class="pillar-card reveal" tabindex="0">
-            <span class="mode-tag">Vendors &amp; CPGs</span>
-            <h3>Deployment Integrity &amp; Rescue</h3>
-            <p class="card-front-text">For teams mid-implementation or post-go-live: design validation, SIT/UAT quality, cutover, hypercare, and stabilization of deployments that are technically live but commercially broken. I translate between Finance, Sales, IT, and the platform — functions that use the same words and mean different things.</p>
-            <div class="card-hover-content">
-              <ul>
-                <li>Design &amp; fit/gap validation</li>
-                <li>SIT/UAT &amp; cutover readiness</li>
-                <li>Post-go-live stabilization &amp; rescue</li>
-                <li>Accrual, settlement &amp; GTN integrity</li>
-                <li>Vendor–client defect translation</li>
-              </ul>
-            </div>
-            <a class="card-link" href="/commercial-systems.html">Explore Deployment &amp; Rescue</a>
-          </article>
-
-          <!-- Card 02: Transaction & Diligence Support -->
-          <article class="pillar-card reveal reveal-delay-1" tabindex="0">
-            <span class="mode-tag">PE &amp; Corporate Buyers</span>
-            <h3>Transaction &amp; Diligence Support</h3>
-            <p class="card-front-text">For investors and buyers evaluating or selecting RGM/TPM platforms — as investment assets or for commercial use: product reality vs. pitch deck, stickiness and switching costs, deployment risk, commercial model viability. Advisory board experience on live PE processes.</p>
-            <div class="card-hover-content">
-              <ul>
-                <li>Platform functional due diligence</li>
-                <li>Vendor claim vs. client outcome assessment</li>
-                <li>Deployment &amp; adoption risk</li>
-                <li>Selection support for corporate buyers</li>
-                <li>Board-ready synthesis</li>
-              </ul>
-            </div>
-            <a class="card-link" href="/strategy-governance.html">Explore Due Diligence</a>
-          </article>
-
-          <!-- Card 03: Capability Building -->
-          <article class="pillar-card reveal reveal-delay-2" tabindex="0">
-            <span class="mode-tag">Universities &amp; Corporate Teams</span>
-            <h3>Capability Building</h3>
-            <p class="card-front-text">University-level teaching (600+ hours, undergraduate and graduate) and executive education in commercial planning, RGM, and FP&amp;A — including Redline, a simulation tool that lets teams practice financial decisions before those decisions become real.</p>
-            <div class="card-hover-content">
-              <ul>
-                <li>Executive education &amp; corporate training</li>
-                <li>FP&amp;A / RGM curriculum design</li>
-                <li>Redline simulation workshops</li>
-                <li>600+ hours, BBA through MBA</li>
-                <li>Change enablement during implementations</li>
-              </ul>
-            </div>
-            <a class="card-link" href="/education-training.html">Explore Teaching &amp; Redline</a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 4. CREDIBILITY STRIP ===== -->
-    <section class="section soft" aria-label="Where the work happened">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <h2>Where the work happened</h2>
-        </div>
-        <p class="intro-text reveal">Field experience spans L'Oréal, Nestlé, Mars, Haleon, and Deoleo across 24 markets in EMEA and North America. Clients include Big Four professional services, private equity, Tier 1–2 CPGs, and higher education institutions. As Finance Director at L'Oréal SalonCentric, I owned promotional finance end-to-end for a $394M business unit and built the team that became its compliance function.</p>
-        <p class="reveal reveal-delay-1" style="margin-top:1rem; font-size:.92rem; color:var(--color-text-dim);">Full timeline in the <a href="/experience.html" style="color:var(--color-copper);">Experience Archive</a> · Tools and prototypes in the <a href="/build-studio.html" style="color:var(--color-copper);">Build Studio</a>.</p>
-      </div>
-    </section>
-
-    <!-- ===== 5. PULL QUOTE ===== -->
-    <section class="pull-quote-section" aria-label="Signature statement">
-      <div class="wrap">
-        <blockquote class="pull-quote reveal">
-          If the problem involves commercial execution, trade spend, ERP behavior, RGM&nbsp;/&nbsp;TPM systems, financial reporting, governance, or outcomes that no one can quite reconcile&nbsp;— send the note.
+  <section class="project" id="donkey" style="--c:var(--butter)">
+    <div class="wrap two">
+      <div>
+        <h2>Mister Donkey</h2>
+        <p>A working weather app hosted by a jackass. He looks up your real forecast, then tells you about it in whichever of ten personalities you deserve that day.</p>
+        <blockquote class="said">“About as welcoming as a wet sock.”
+          <footer>Mister Donkey on Lyon, 22 December 2026</footer>
         </blockquote>
+        <a class="button" href="https://weatherjackass.com">Get insulted at weatherjackass.com</a>
       </div>
-    </section>
-
-    <!-- ===== 6. PROJECTS STRIP ===== -->
-    <section class="projects-strip" aria-label="Projects">
-      <div class="wrap">
-        <h2 class="reveal">Projects</h2>
-        <div class="projects-row">
-          <a class="project-chip reveal" href="/fpa-simulator.html">Redline</a>
-          <a class="project-chip reveal reveal-delay-1" href="/mister-donkey.html">Mister Donkey</a>
-          <a class="project-chip reveal reveal-delay-2" href="/global-ai.html">Global AI</a>
-          <a class="project-chip reveal reveal-delay-3" href="/advocacy.html">Advocacy &amp; Resilience</a>
-          <a class="project-chip reveal reveal-delay-4" href="/team.html">ANSI Art Gallery</a>
-        </div>
+      <div class="donkeys">
+        <img src="img/donkeys/main.webp" alt="Mister Donkey winking over his sunglasses" width="400" height="400">
+        <img src="img/donkeys/pirate.webp" alt="Pirate Donkey" width="400" height="400">
+        <img src="img/donkeys/corporate.webp" alt="Corporate Donkey" width="400" height="400">
+        <img src="img/donkeys/groovy.webp" alt="Groovy Donkey" width="400" height="400">
+        <img src="img/donkeys/drill-sergeant.webp" alt="Drill Sergeant Donkey" width="400" height="400">
+        <img src="img/donkeys/detective.webp" alt="Detective Donkey" width="400" height="400">
+        <img src="img/donkeys/drama.webp" alt="Drama Donkey" width="400" height="400">
+        <img src="img/donkeys/doomsday.webp" alt="Doomsday Donkey" width="400" height="400">
+        <img src="img/donkeys/mobster.webp" alt="Mobster Donkey" width="400" height="400">
+        <img src="img/donkeys/fluid.webp" alt="Fluid Donkey" width="400" height="400">
       </div>
-    </section>
-
-    <!-- ===== 7. CONTACT CTA ===== -->
-    <section class="contact-cta section" aria-label="Contact">
-      <div class="wrap">
-        <h2 class="reveal">Get in touch</h2>
-        <p class="reveal reveal-delay-1">If the problem involves commercial execution, trade spend, ERP behavior, RGM / TPM systems, financial reporting, governance, or outcomes that no one can quite reconcile — send the note.</p>
-        <div class="actions reveal reveal-delay-2">
-          <a class="btn accent" href="mailto:joshua@doppleredward.com">Contact Joshua</a>
-          <a class="btn" href="/assets/docs/Joshua_Dopkowski_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-          <a class="btn" href="/experience.html">View Full Experience</a>
-        </div>
-        <p class="reveal reveal-delay-3" style="margin-top:1.5rem; font-size:.88rem; color:var(--color-text-dim);">
-          Lyon, France · <a href="mailto:joshua@doppleredward.com" style="color:var(--color-copper);">joshua@doppleredward.com</a> · <a href="https://www.linkedin.com/in/joshuadopkowski/" target="_blank" rel="noopener" style="color:var(--color-copper);">LinkedIn</a>
-        </p>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <div class="footer-top">
-        <span class="footer-name">Joshua Dopkowski — Doppler/Edward</span>
-        <span class="footer-tagline">RGM &amp; TPM deployment integrity · Commercial finance · Due diligence · Executive education.</span>
-        <span class="footer-contact">Lyon, France · <a href="mailto:joshua@doppleredward.com">joshua@doppleredward.com</a> · <a href="https://www.linkedin.com/in/joshuadopkowski/" target="_blank" rel="noopener">LinkedIn</a></span>
-      </div>
-      <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="/" aria-current="page">Home</a>
-        <a href="/commercial-systems.html">Deployment &amp; Rescue</a>
-        <a href="/education-training.html">Teaching &amp; Redline</a>
-        <a href="/strategy-governance.html">Due Diligence</a>
-        <a href="/build-studio.html">Build Studio</a>
-        <a href="/fpa-simulator.html">Redline</a>
-        <a href="/blog.html">Blog</a>
-        <a href="/team.html">ANSI Art Gallery</a>
-        <a href="/assets/docs/Joshua_Dopkowski_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-      </nav>
-      <p class="footer-copy">&copy; Joshua Dopkowski / Doppler/Edward</p>
     </div>
-  </footer>
+  </section>
 
-  <script src="/js/site.js"></script>
+  <section class="project" id="redline" style="--c:var(--fiesta);--t:var(--white)">
+    <div class="wrap two">
+      <div>
+        <h2>Redline</h2>
+        <p>A finance simulator where you make the decisions and then live with them. It began as two classroom games I built by hand, called Little Builders and Founders, back when I was teaching finance.</p>
+        <p>The full version is a prototype I'm building in the Godot game engine, and it isn't ready to share. This dashboard is a small taste. Try to make a profit without running out of cash.</p>
+      </div>
+      <div class="dash">
+        <svg viewBox="0 0 320 188" role="img" aria-label="Gauge showing how much of the company's cash is tied up">
+          <path d="M40 160A120 120 0 0 1 257 89" fill="none" stroke="#cfd4d9" stroke-width="16"/>
+          <path d="M257 89A120 120 0 0 1 280 160" fill="none" stroke="#ff3b28" stroke-width="16"/>
+          <text x="40" y="184">Calm</text><text x="160" y="72">Cash tied up</text><text x="278" y="184">Broke</text>
+          <g id="needle"><path d="M156 160 160 52 164 160Z" fill="#f3bd4e"/></g>
+          <circle cx="160" cy="160" r="12" fill="#f3bd4e"/>
+        </svg>
+        <p class="read" id="read" aria-live="polite">Move a slider to start.</p>
+        <label for="price">Your price <output id="price-o">€100</output><input id="price" type="range" min="70" max="140" value="100"></label>
+        <label for="days">Days customers take to pay <output id="days-o">45</output><input id="days" type="range" min="0" max="120" value="45"></label>
+        <label for="stock">Days of stock in the warehouse <output id="stock-o">40</output><input id="stock" type="range" min="5" max="120" value="40"></label>
+        <small>Made-up company: 1,000 units a month at €100, €60 to make each one, €28,000 in fixed costs and €300,000 of cash. Raise the price and you sell fewer.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="project" id="writing" style="--c:var(--mint)">
+    <div class="wrap head">
+      <h2>Stock takes</h2>
+      <p>I write for Seeking Alpha about whether a company's story survives contact with its own numbers. It often doesn't.</p>
+      <ul class="pieces">
+        <li><a href="https://seekingalpha.com/article/4924207-fossil-with-a-little-luck-things-might-stay-the-same"><h3>Fossil: With A Little Luck, Things Might Stay The Same</h3><span>July 2026, rated Hold</span></a></li>
+        <li><a href="https://seekingalpha.com/author/joshua-dopkowski"><h3>Estee Lauder: Too Little, Too Late, Too Expensive</h3><span>June 2026, rated Sell</span></a></li>
+      </ul>
+      <a class="button" href="https://seekingalpha.com/author/joshua-dopkowski">Read me on Seeking Alpha</a>
+      <p class="fine" style="margin-top:22px">My own opinions, written on my own time. Not investment advice.</p>
+    </div>
+  </section>
+
+  <section class="project" id="book" style="--c:var(--sonic);--t:var(--white)">
+    <div class="wrap two">
+      <div>
+        <h2>Drinking the Waterfall</h2>
+        <p>Every product has a list price. Then the discounts, promotions and rebates pour out of it, and somebody has to explain what's left. People in the trade call that the price waterfall.</p>
+        <p>I'm writing a book about how that works, where it breaks, and what AI can and can't fix. An excerpt will go here when one is fit to be seen.</p>
+      </div>
+      <ul class="fall" aria-label="A price waterfall, from list price down to what you keep">
+        <li style="--top:0;--end:48px;--fill:#fffdf7"><span>List price</span></li>
+        <li style="--top:0;--end:78%"><span>Discounts</span></li>
+        <li style="--top:22%;--end:46%"><span>Promos</span></li>
+        <li style="--top:54%;--end:30%"><span>Rebates</span></li>
+        <li style="--top:70%;--end:48px;--fill:#f3bd4e"><span>What you keep</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="pair">
+    <section id="french" style="--c:var(--white)">
+      <h2>Finally French</h2>
+      <p>A practice app for the French nobody teaches you: the landlord, the doctor, the prefecture, the work lunch where everyone talks at once. It has daily drills, slang and pronunciation.</p>
+      <p>It runs on my machine and nowhere else yet. I'm also the main test subject.</p>
+    </section>
+    <section id="jolt" style="--c:#f28a2e">
+      <h2>JOLT</h2>
+      <p>JSON is how computers send each other notes. JOLT is my shorter version, and it started as a joke. Now it has a spec, a test suite and a command line, so I'm no longer sure who the joke is on.</p>
+      <a class="button" href="https://github.com/dopplercockpit/JOLT">See JOLT on GitHub</a>
+    </section>
+  </div>
+
+  <section class="project crt">
+    <div class="wrap two">
+      <div>
+        <h2>Before the web, there was this.</h2>
+        <p>I grew up on bulletin boards, where the art was made of text characters and arrived one line at a time. I keep a small gallery of it.</p>
+        <a class="button" href="gallery.html">Enter the ANSI gallery</a>
+      </div>
+      <div class="strip">
+        <img src="img/ansi/dragon.webp" alt="ANSI dragon" loading="lazy">
+        <img src="img/ansi/street-fighter.webp" alt="ANSI Street Fighter piece by ACiD Productions" loading="lazy">
+        <img src="img/ansi/she-viking.webp" alt="ANSI Viking warrior" loading="lazy">
+        <img src="img/ansi/torque-redline.webp" alt="ANSI portrait of Torque Redline" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Built by Josh Dopkowski in Lyon, France, mostly in the evenings.</p>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="https://www.linkedin.com/in/joshuadopkowski/">LinkedIn</a></li>
+      <li><a href="https://seekingalpha.com/author/joshua-dopkowski">Seeking Alpha</a></li>
+      <li><a href="mailto:joshua@doppleredward.com">joshua@doppleredward.com</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/site.js"></script>
 </body>
 </html>

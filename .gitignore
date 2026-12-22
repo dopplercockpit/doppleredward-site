@@ -12,3 +12,7 @@ out/
 # secrets
 .env
 .env.*
+
+# browser junk from the old CV-to-PDF script
+.tmp/
+.claude/settings.local.json

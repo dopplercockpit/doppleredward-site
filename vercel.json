@@ -29,5 +29,112 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/build-studio.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/work.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/commercial-systems.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/strategy-governance.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/education-training.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/rgm.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/global-ai.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/advocacy.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/activism.html",
+      "destination": "/index.html#board",
+      "permanent": false
+    },
+    {
+      "source": "/fpa-simulator.html",
+      "destination": "/index.html#redline",
+      "permanent": false
+    },
+    {
+      "source": "/redline.html",
+      "destination": "/index.html#redline",
+      "permanent": false
+    },
+    {
+      "source": "/mister-donkey.html",
+      "destination": "/index.html#donkey",
+      "permanent": false
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/index.html#writing",
+      "permanent": false
+    },
+    {
+      "source": "/writing.html",
+      "destination": "/index.html#writing",
+      "permanent": false
+    },
+    {
+      "source": "/experience.html",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/expertise.html",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/teaching.html",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/cv-print.html",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/team.html",
+      "destination": "/gallery.html",
+      "permanent": false
+    }
   ]
 }

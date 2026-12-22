@@ -1,161 +1,51 @@
-/* Doppler/Edward — site.js v6 */
+/* Two small jobs: make the pedals feel stomped, and run the Redline toy. */
 (function () {
   "use strict";
 
-  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var isMobile = function () { return window.innerWidth <= 700; };
-
-  /* ---- Mobile nav ---------------------------------------- */
-  document.addEventListener("DOMContentLoaded", function () {
-    var toggles = document.querySelectorAll("[data-nav-toggle]");
-    var navLinks = document.querySelector(".links");
-
-    if (toggles.length && navLinks) {
-      toggles.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var isOpen = navLinks.classList.toggle("mobile-open");
-          btn.setAttribute("aria-expanded", String(isOpen));
-        });
-      });
-
-      // close on outside click
-      document.addEventListener("click", function (e) {
-        if (navLinks.classList.contains("mobile-open") &&
-            !navLinks.contains(e.target) &&
-            !e.target.closest("[data-nav-toggle]")) {
-          navLinks.classList.remove("mobile-open");
-          toggles.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
-        }
-      });
-
-      // close on Escape
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && navLinks.classList.contains("mobile-open")) {
-          navLinks.classList.remove("mobile-open");
-          toggles.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
-        }
-      });
-    }
-
-    /* ---- Submenu accordion (mobile only) ------------------- */
-    document.querySelectorAll("[data-sub-toggle]").forEach(function (btn) {
-      var submenu = btn.closest(".has-sub").querySelector(".submenu");
-      if (!submenu) return;
-
-      // if a child link is the current page, open accordion on load
-      if (isMobile() && submenu.querySelector("[aria-current='page']")) {
-        submenu.classList.add("mobile-sub-open");
-        btn.setAttribute("aria-expanded", "true");
-      }
-
-      btn.addEventListener("click", function (e) {
-        e.stopPropagation();
-        if (!isMobile()) return; // desktop: hover handles it
-        var isOpen = submenu.classList.toggle("mobile-sub-open");
-        btn.setAttribute("aria-expanded", String(isOpen));
-      });
-    });
-
-    /* ---- Scroll reveal ----------------------------------- */
-    var revealEls = document.querySelectorAll(".reveal");
-    if (revealEls.length) {
-      if (reducedMotion) {
-        revealEls.forEach(function (el) { el.classList.add("visible"); });
-      } else {
-        var revealObs = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              revealObs.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.15 });
-        revealEls.forEach(function (el) { revealObs.observe(el); });
-      }
-    }
-
-    /* ---- Evidence bar count-up --------------------------- */
-    var statNums = document.querySelectorAll("[data-count]");
-    if (statNums.length) {
-      if (reducedMotion) {
-        statNums.forEach(function (el) {
-          el.textContent = el.getAttribute("data-display");
-        });
-      } else {
-        var countObs = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              var el = entry.target;
-              animateCount(el);
-              countObs.unobserve(el);
-            }
-          });
-        }, { threshold: 0.4 });
-        statNums.forEach(function (el) { countObs.observe(el); });
-      }
-    }
-
-    /* ---- Throughline skill card toggle ------------------- */
-    document.querySelectorAll(".skill-toggle").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var card = btn.closest(".skill-card");
-        var expanded = card.getAttribute("data-expanded") === "true";
-        card.setAttribute("data-expanded", String(!expanded));
-        btn.setAttribute("aria-expanded", String(!expanded));
-        btn.innerHTML = !expanded ? "&#9660; Hide detail" : "&#9658; Show detail";
-      });
-    });
-
-    /* ---- Experience card toggle -------------------------- */
-    document.querySelectorAll(".exp-toggle").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var card = btn.closest(".exp-card");
-        var expanded = card.getAttribute("data-expanded") === "true";
-        card.setAttribute("data-expanded", String(!expanded));
-        btn.setAttribute("aria-expanded", String(!expanded));
-        btn.textContent = !expanded ? "▾ Hide detail" : "▸ Show detail";
-      });
-    });
-
-    /* ---- Pillar card keyboard expand --------------------- */
-    document.querySelectorAll(".pillar-card").forEach(function (card) {
-      card.setAttribute("tabindex", "0");
-      card.setAttribute("role", "button");
-      card.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          var link = card.querySelector("a.card-link");
-          if (link) link.click();
-        }
-      });
+  // Hold the pedal down briefly, so a quick tap still looks like a stomp.
+  document.querySelectorAll(".pedal").forEach(function (pedal) {
+    pedal.addEventListener("click", function () {
+      pedal.classList.add("stomped");
+      setTimeout(function () { pedal.classList.remove("stomped"); }, 220);
     });
   });
 
-  /* ---- Count-up helper ----------------------------------- */
-  function easeOut(t) {
-    return 1 - Math.pow(1 - t, 3);
+  // The Redline toy. A one-month model of a made-up company.
+  var price = document.getElementById("price");
+  if (!price) return;
+  var days = document.getElementById("days");
+  var stock = document.getElementById("stock");
+  var needle = document.getElementById("needle");
+  var read = document.getElementById("read");
+
+  var BASE_PRICE = 100, BASE_UNITS = 1000, UNIT_COST = 60, FIXED = 28000, CASH = 300000;
+  var ELASTICITY = -1.6; // price up 10% means about 14% fewer units sold
+
+  function euros(n) { return "€" + Math.abs(Math.round(n / 100) * 100).toLocaleString("en-GB"); }
+
+  function run() {
+    var p = +price.value;
+    var units = BASE_UNITS * Math.pow(p / BASE_PRICE, ELASTICITY);
+    var sales = units * p;
+    var profit = units * (p - UNIT_COST) - FIXED;
+    // Cash is stuck in unpaid invoices and in unsold stock.
+    var tied = sales * days.value / 30 + units * UNIT_COST * stock.value / 30;
+    var load = tied / CASH;
+
+    document.getElementById("price-o").textContent = "€" + p;
+    document.getElementById("days-o").textContent = days.value;
+    document.getElementById("stock-o").textContent = stock.value;
+    needle.style.transform = "rotate(" + (Math.min(load, 1) * 180 - 90) + "deg)";
+
+    var money = profit >= 0 ? "You make " + euros(profit) + " a month" : "You lose " + euros(profit) + " a month";
+    var verdict;
+    if (load >= 1) verdict = profit >= 0 ? " on paper, and you can't make payroll. Welcome to finance." : " and the cash is gone. The bank would like a word.";
+    else if (load >= 0.8) verdict = " with " + euros(tied) + " tied up. You're in the red zone.";
+    else if (profit < 0) verdict = ". Plenty of cash, for now.";
+    else verdict = " with " + euros(tied) + " tied up. Boring. Good.";
+    read.textContent = money + verdict;
   }
 
-  function animateCount(el) {
-    var target  = parseFloat(el.getAttribute("data-count"));
-    var display = el.getAttribute("data-display");
-    var duration = 1500;
-    var start = null;
-    var isInt = (target === Math.floor(target));
-
-    function step(ts) {
-      if (!start) start = ts;
-      var elapsed = ts - start;
-      var progress = Math.min(elapsed / duration, 1);
-      var eased = easeOut(progress);
-      var current = target * eased;
-      el.textContent = isInt ? Math.floor(current) : current.toFixed(0);
-      if (progress < 1) {
-        requestAnimationFrame(step);
-      } else {
-        el.textContent = display;
-      }
-    }
-    requestAnimationFrame(step);
-  }
+  [price, days, stock].forEach(function (el) { el.addEventListener("input", run); });
+  run();
 })();
