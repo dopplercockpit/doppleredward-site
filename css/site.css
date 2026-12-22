@@ -150,6 +150,11 @@ body.bbs { background: #000; color: #aaa; font: 24px/1.25 var(--bbs); }
 .bbs :focus-visible { outline-color: #ffff55; box-shadow: none; }
 .bbs footer { background: #0000aa; font-family: var(--bbs); }
 
+/* Narrower pedals: footswitch moves right so it never covers the status label */
+@media (max-width: 1240px) {
+  .foot { grid-template-columns: 1fr auto; }
+  .foot::after { display: none; }
+}
 @media (max-width: 960px) {
   .pedals { grid-template-columns: repeat(2, 1fr); gap: 24px 18px; }
   .pedals li:nth-child(n)::after { display: none; }
